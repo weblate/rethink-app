@@ -6,7 +6,7 @@ Säker: Visar nätverksaktiviteten från installerade appar och låter dig inakt
 
 Skyddad: Första försvarslinjen mot spionprogram, utpressningsprogram och skadlig kod som stjäl personuppgifter och tar över konton. Skyddar mot DNS-manipulation som vanligtvis används för att censurera webbplatser, sociala medier och meddelandeappar.
 
-Snabb: DNS-servrar på över 300 platser runt om i världen gör att din internetanslutning blir så snabb och hög tillgänglig som möjligt.
+Snabb: DNS-servrar på över 300 platser runt om i världen gör att din internetanslutning blir så snabb och tillgänglig som möjligt.
 
 Öppen: Öppen källkod och helt fri från spårare.
 

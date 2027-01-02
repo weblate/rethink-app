@@ -1,1 +1,1 @@
-App-Brandvägg, kör WireGuard VPN, iaktta nätverk, blocka skadlig kod, ändra DNS.
+Konfigurera appar med brandväggen, använd WireGuard-VPN, övervaka nätverket, blockera skadlig programvara och ändra DNS.

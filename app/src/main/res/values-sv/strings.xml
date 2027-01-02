@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lbl_network" translatable="true">nätverk</string>
+    <string name="lbl_network" translatable="true">Nätverk</string>
     <string name="lbl_logs" translatable="true">Loggar</string>
     <string name="lbl_import" translatable="true">Importera</string>
     <string name="lbl_wireguard" translatable="true">WireGuard</string>
@@ -10,7 +10,7 @@
     <string name="lbl_addresses" translatable="true">Adresser</string>
     <string name="lbl_dns_servers" translatable="true">DNS-servrar</string>
     <string name="lbl_ip_rules" translatable="true">IP-regler</string>
-    <string name="lbl_maybe_blocked" translatable="true">Kanske Blockerad</string>
+    <string name="lbl_maybe_blocked" translatable="true">Möjligen blockerad</string>
     <string name="lbl_rules" translatable="true">Regler</string>
     <string name="lbl_allowed" translatable="true">Tillåten</string>
     <string name="lbl_create" translatable="true">Skapa</string>
@@ -20,15 +20,15 @@
     <string name="lbl_qr_code" translatable="true">QR-kod</string>
     <string name="lbl_domain" translatable="true">Domän</string>
     <string name="lbl_wildcard" translatable="true">Jokertecken</string>
-    <string name="lbl_public_key" translatable="true">Publik Nyckel</string>
+    <string name="lbl_public_key" translatable="true">Offentlig nyckel</string>
     <string name="lbl_private_key" translatable="true">Privat nyckel</string>
     <string name="lbl_disabled" translatable="true">Inaktiverad</string>
     <string name="title_about" translatable="true">Om</string>
     <string name="title_settings" translatable="true">Inställningar</string>
     <string name="title_statistics" translatable="true">Statistik</string>
     <string name="pause_title_desc" translatable="true">sover …</string>
-    <string name="settings_title_desc" translatable="true">En mycket anpassningsbar DNS- och brandvägg</string>
-    <string name="about_title_desc" translatable="true">Upptäck och blockera nätverkssäkerhetshot</string>
+    <string name="settings_title_desc" translatable="true">En mycket anpassningsbar DNS- och brandväggslösning</string>
+    <string name="about_title_desc" translatable="true">Upptäck och blockera nätverkshot</string>
     <string name="txt_home" translatable="true">Hem</string>
     <string name="accessibility_service_description" translatable="true">Rethink använder tillgänglighetstjänsten för att upptäcka appar i bakgrunden och tillämpa brandväggsregler på dem. Rethink samlar inte in eller säljer någon information.</string>
     <string name="next" translatable="true">Nästa</string>
@@ -50,7 +50,7 @@
     <string name="lbl_inactive" translatable="true">Inaktiv</string>
     <string name="lbl_socks5" translatable="true">SOCKS5</string>
     <string name="lbl_http" translatable="true">HTTP</string>
-    <string name="lbl_http_socks5" translatable="true">HTTP och SOCKS5</string>
+    <string name="lbl_http_socks5" translatable="true">HTTPS och SOCKS5</string>
     <string name="lbl_fast" translatable="true">snabb</string>
     <string name="lbl_slow" translatable="true">långsam</string>
     <string name="lbl_very" translatable="true">mycket</string>
@@ -63,7 +63,7 @@
     <string name="lbl_preshared_key" translatable="true">Delad nyckel</string>
     <string name="lbl_insecure" translatable="true">(osäkert)</string>
     <string name="lbl_optional" translatable="true">(valfritt)</string>
-    <string name="lbl_persistent_keepalive" translatable="true">Beständig keepalive</string>
+    <string name="lbl_persistent_keepalive" translatable="true">Beständiga keepalive-paket</string>
     <string name="lbl_allowed_ips" translatable="true">Tillåtna IP-adresser</string>
     <string name="lbl_save" translatable="true">Spara</string>
     <string name="slide_2_desc" translatable="true">Rethink är det enklaste sättet att övervaka nätverksaktivitet, kringgå internetcensur och tillämpa brandväggsregler på appar på din Android-enhet.</string>
@@ -216,7 +216,7 @@
     <string name="settings_ptrans_heading" translatable="true">Tvinga utgående IPv4</string>
     <string name="settings_ptrans_desc" translatable="true">Översätt utgående IPv6-trafik till IPv4 på enheten. Aktivera detta om du är ansluten till ett nätverk med enbart IPv4.</string>
     <string name="settings_allow_lan_heading" translatable="true">Routa inte privata IP-adresser</string>
-    <string name="settings_allow_lan_desc" translatable="true">Undanta LAN, loopback, multicast och länk-lokala rutter från Rethinks VPN-tunnel.</string>
+    <string name="settings_allow_lan_desc" translatable="true">Undanta LAN, loopback, broadcast och länklokala rutter från Rethinks VPN-tunnel.</string>
     <string name="settings_allow_bypass_heading" translatable="true">Aktivera nätverkssynlighet</string>
     <string name="settings_allow_bypass_desc" translatable="true">Tillåt appar som begär det att komma åt alla tillgängliga nätverk. Dessa appar kan vid behov kringgå Rethinks VPN-tunnel. Vissa ljud- och videokonferensappar, som Zoom och Meet, kan behöva detta för att fungera korrekt.</string>
     <string name="settings_lock_down_mode_desc" translatable="true">Vissa alternativ är inaktiverade när VPN körs i låst läge. <u>Se VPN-inställningar</u>.</string>
@@ -224,8 +224,8 @@
     <string name="settings_proxy_header" translatable="true">Proxy</string>
     <string name="settings_socks5_heading" translatable="true">Ställ in SOCKS5-proxy</string>
     <string name="settings_socks5_desc" translatable="true">Vidarebefordra anslutningar till en SOCKS5-slutpunkt.</string>
-    <string name="settings_https_heading" translatable="true">Ställ in HTTP(S)-CONNECT-proxy</string>
-    <string name="settings_https_desc" translatable="true">Vidarebefordra anslutningar till en HTTP(S)-CONNECT-slutpunkt.</string>
+    <string name="settings_https_heading" translatable="true">HTTP-proxy</string>
+    <string name="settings_https_desc" translatable="true">Vidarebefordra anslutningar via en HTTP-proxy.</string>
     <string name="orbot" translatable="true">Orbot</string>
     <string name="orbot_socks5" translatable="true">Endast TCP-proxy</string>
     <string name="orbot_socks5_desc" translatable="true">Vidarebefordrar alla TCP-anslutningar till Orbot.</string>
@@ -249,7 +249,7 @@
     <string name="orbot_stop_dialog_negative" translatable="true">Stoppa Orbot</string>
     <string name="orbot_stop_dialog_neutral" translatable="true">Ändra DNS</string>
     <string name="orbot_title" translatable="true">Orbot och proxyservrar</string>
-    <string name="orbot_explanation" translatable="true">Orbot är en fri proxyapp som låter andra appar använda internet på ett mer &lt;u&gt;säkert&lt;/u&gt; sätt. \\nOrbot använder &lt;u&gt;Tor&lt;/u&gt; för att kryptera din internettrafik, vilket hjälper dig att &lt;u&gt;kringgå censur&lt;/u&gt; och skydda dig mot former av &lt;u&gt;nätverksövervakning&lt;/u&gt; som hotar personlig frihet och integritet. \\n&lt;u&gt;TCP-proxy&lt;/u&gt;: Rethink vidarebefordrar endast TCP-anslutningar från &lt;i&gt;inkluderade&lt;/i&gt; appar till Orbot. \\n&lt;u&gt;HTTP-proxy&lt;/u&gt;: Rethink &lt;i&gt;upprättar&lt;/i&gt; en HTTP CONNECT-tunnel till Orbot och vidarebefordrar endast TCP-anslutningar från &lt;i&gt;inkluderade&lt;/i&gt; appar.</string>
+    <string name="orbot_explanation" translatable="true">Orbot är en fri proxyapp som låter andra appar använda internet på ett mer &lt;u&gt;säkert&lt;/u&gt; sätt. \nOrbot använder &lt;u&gt;Tor&lt;/u&gt; för att kryptera din internettrafik, vilket hjälper dig att &lt;u&gt;kringgå censur&lt;/u&gt; och skydda dig mot former av &lt;u&gt;nätverksövervakning&lt;/u&gt; som hotar personlig frihet och integritet. \n&lt;u&gt;TCP-proxy&lt;/u&gt;: Rethink vidarebefordrar endast TCP-anslutningar från &lt;i&gt;inkluderade&lt;/i&gt; appar till Orbot. \n&lt;u&gt;HTTP-proxy&lt;/u&gt;: Rethink &lt;i&gt;upprättar&lt;/i&gt; en HTTP CONNECT-tunnel till Orbot och vidarebefordrar endast TCP-anslutningar från &lt;i&gt;inkluderade&lt;/i&gt; appar.</string>
     <string name="orbot_install_dialog_title" translatable="true">Installera Orbot?</string>
     <string name="orbot_install_dialog_message" translatable="true">Orbot ger Android funktionerna i Tor.</string>
     <string name="orbot_install_dialog_positive" translatable="true">Installera</string>
@@ -370,7 +370,7 @@
     <string name="hsf_start_btn_state" translatable="true">starta</string>
     <string name="hsf_stop_btn_state" translatable="true">stoppa</string>
     <string name="hsf_downtime" translatable="true">(inaktiv sedan %1$s)</string>
-    <string name="hsf_vpn_dialog_header" translatable="true">Observera!</string>
+    <string name="hsf_vpn_dialog_header" translatable="true">Behörighet för lokalt VPN</string>
     <string name="hsf_vpn_prepare_failure" translatable="true">Antingen saknas VPN-behörighet eller så kör en annan app i läget alltid-på-VPN.</string>
     <string name="hsf_notification_permission_failure" translatable="true">Aktivera aviseringsbehörigheten på inställningsskärmen</string>
     <string name="hsf_start_dialog_header" translatable="true">Starta %1$s</string>
@@ -490,7 +490,7 @@
     <string name="dns_btm_latency_ms" translatable="true">%1$s s</string>
     <string name="dns_btm_record_type" translatable="true">Förfrågetyp: %1$s</string>
     <string name="hs_download_positive_default" translatable="true">OK</string>
-    <string name="hs_download_positive_play_store" translatable="true">Slutför uppdatering</string>
+    <string name="hs_download_positive_play_store" translatable="true">Öppna Play Butik</string>
     <string name="hs_download_positive_website" translatable="true">Besök webbplatsen</string>
     <string name="hs_download_negative_default" translatable="true">Påminn mig senare</string>
     <string name="univ_firewall_rule_1" translatable="true">Blockera alla appar när enheten är låst</string>
@@ -502,7 +502,7 @@
     <string name="univ_firewall_rule_7" translatable="true">Blockera IPv4 i IPv6 (experimentellt)</string>
     <string name="univ_firewall_rule_8" translatable="true">Blockera trafik på port 80 (osäker HTTP)</string>
     <string name="univ_firewall_rule_9" translatable="true">Blockera på nätverk med datatak (mobilt)</string>
-    <string name="univ_firewall_rule_10" translatable="true">Blockera alla utom kringgångna appar och IP-adresser</string>
+    <string name="univ_firewall_rule_10" translatable="true">Blockera allt utom appar och IP-adresser som omfattas av undantag</string>
     <string name="univ_view_blocked_ip" translatable="true">IP- och portregler</string>
     <string name="univ_view_blocked_ip_desc" translatable="true">Ändra blockerade eller betrodda domän-, IP- och portregler.</string>
     <string name="univ_ip_delete_individual_toast" translatable="true">%1$s har tagits bort.</string>
@@ -611,7 +611,7 @@
     <string name="firewall_rule_block_udp_ntp" translatable="true">UDP blockerad</string>
     <string name="firewall_rule_block_dns_bypass" translatable="true">DNS kringgås</string>
     <string name="firewall_rule_exempt_app_bypass_univ" translatable="true">Kringgången app</string>
-    <string name="firewall_rule_exempt_dns_proxied" translatable="true">DNS proxyskyddad</string>
+    <string name="firewall_rule_exempt_dns_proxied" translatable="true">DNS via proxy</string>
     <string name="firewall_rule_exempt_orbot_setup" translatable="true">Orbot-konfiguration</string>
     <string name="firewall_rule_block_http" translatable="true">Osäker HTTP</string>
     <string name="firewall_rule_global_lockdown" translatable="true">Låst läge</string>
@@ -632,7 +632,7 @@
     <string name="firewall_rule_block_ip_univ_desc" translatable="true"><![CDATA[En användarinställd brandväggsregel blockerade <i>mål-IP-adressen/-porten</i>.<br><br> Ändra detta på fliken <i>Universell</i>.]]></string>
     <string name="firewall_rule_block_ip_desc" translatable="true"><![CDATA[En användarinställd brandväggsregel blockerade <i>mål-IP-adressen</i>.<br><br> Ändra detta på skärmen <i>Appspecifik brandvägg</i>.]]></string>
     <string name="firewall_rule_trusted_ip_desc" translatable="true"><![CDATA[Anslutningen tilläts eftersom <i>mål-IP-adressen</i> är inställd som en betrodd IP-adress.<br><br> Ändra detta på skärmen <i>Appspecifik brandvägg</i>.]]></string>
-    <string name="firewall_rule_bypass_universal_ip_desc" translatable="true"><![CDATA[Anslutningen tilläts eftersom <i>mål-IP-adressen</i> är inställd på att kringgå alla universella brandväggsregler.<br/><br/> Ändra detta under <i>IP-regler<i> på fliken <i>Universell</i>.]]></string>
+    <string name="firewall_rule_bypass_universal_ip_desc" translatable="true"><![CDATA[Anslutningen tilläts eftersom <i>mål-IP-adressen</i> är inställd på att kringgå alla universella brandväggsregler.<br/><br/> Ändra detta under <i>IP-regler</i> på fliken <i>Universell</i>.]]></string>
     <string name="firewall_rule_device_lock_desc" translatable="true"><![CDATA[Anslutningen omfattades av brandväggen eftersom <i>enheten var låst</i> då.<br><br> Ändra detta på fliken <i>Universell</i>.]]></string>
     <string name="firewall_rule_foreground_desc" translatable="true"><![CDATA[Anslutningen omfattades av brandväggen eftersom källappen <i>inte var i förgrunden</i>.<br><br> Ändra detta på fliken <i>Universell</i>.]]></string>
     <string name="firewall_rule_unknown_desc" translatable="true"><![CDATA[Anslutningen omfattades av brandväggen eftersom <i>källappen</i> inte kunde fastställas.<br><br> Ändra detta på fliken <i>Universell</i>.]]></string>
@@ -721,7 +721,7 @@
     <string name="ada_app_status_bypass_dns_firewall" translatable="true">kommer att kringgå universella DNS- och brandväggsregler</string>
     <string name="ada_app_status_unknown" translatable="true">är okänd</string>
     <string name="ada_firewall_title" translatable="true">Brandväggsregler för appen</string>
-    <string name="ada_network_log_title" translatable="true">Nätverkslogg för appen</string>
+    <string name="ada_network_log_title" translatable="true">Nätverksstatistik för appen</string>
     <string name="ada_app_firewall" translatable="true">Brandvägg</string>
     <string name="ada_app_metered" translatable="true">Med datatak</string>
     <string name="ada_app_unmetered" translatable="true">Utan datatak</string>
@@ -743,9 +743,9 @@
     <string name="rbl_parental_control" description="The text appears as part of the blocklist setup screen as categories or headlines" translatable="true">Föräldrakontroll</string>
     <string name="rbl_parental_control_desc" description="The text appears as blocklists description in configure screen" translatable="true">Blockera vuxen- och piratkopierat innehåll, nätspel och dejting samt sociala medier.</string>
     <string name="rbl_privacy" description="The text appears as part of the blocklist setup screen as categories or headlines" translatable="true">Integritet</string>
-    <string name="rbl_privacy_desc" description="The text appears as blocklists description in configure screen" translatable="true">Blockera uppmärksamhetsprogram, spionprogram och skrämselprogram.</string>
+    <string name="rbl_privacy_desc" description="The text appears as blocklists description in configure screen" translatable="true">Blockera programvara som avleder uppmärksamheten, spionprogram och skrämselprogram.</string>
     <string name="rbl_security" description="The text appears as part of the blocklist setup screen as categories or headlines" translatable="true">Säkerhet</string>
-    <string name="rbl_security_desc" description="The text appears as blocklists description in configure screen" translatable="true">Blockera skadlig programvara, utpressningsprogram, kryptoskadlig kod, nätfiske och andra hot.</string>
+    <string name="rbl_security_desc" description="The text appears as blocklists description in configure screen" translatable="true">Blockera skadlig programvara, utpressningsprogram, kryptoskadlig kod, nätfiskare och andra hot.</string>
     <string name="rt_dialog_title" translatable="true">Spara ändringar</string>
     <string name="rt_dialog_message" translatable="true">Vill du tillämpa de nykonfigurerade blocklistorna?</string>
     <string name="rt_dialog_neutral" translatable="true">Fortsätt</string>
@@ -780,12 +780,12 @@
     <string name="lbbs_heading" translatable="true">Konfigurera fler än 195 blocklistor</string>
     <string name="brbs_title" translatable="true">Säkerhetskopiering och återställning</string>
     <string name="brbs_backup_title" translatable="true">Säkerhetskopiering</string>
-    <string name="brbs_backup_desc" translatable="true">Säkerhetskopiera appinställningar, nätverks- och DNS-loggar</string>
+    <string name="brbs_backup_desc" translatable="true">Säkerhetskopiera appinställningar, brandväggsregler och proxyservrar</string>
     <string name="brbs_restore_title" translatable="true">Återställ</string>
     <string name="brbs_restore_desc" translatable="true">Återställ från en säkerhetskopia</string>
-    <string name="brbs_backup_restore_desc" translatable="true">Fungerar inte mellan appversioner</string>
+    <string name="brbs_backup_restore_desc" translatable="true">Säkerhetskopior från äldre versioner migreras automatiskt. För nyare säkerhetskopior måste appen först uppdateras.</string>
     <string name="brbs_backup_dialog_title" translatable="true">Säkerhetskopiera</string>
-    <string name="brbs_backup_dialog_message" translatable="true">Säkerhetskopierar appinställningar samt nätverks- och DNS-loggar till en fil. VPN startas om.</string>
+    <string name="brbs_backup_dialog_message" translatable="true">Säkerhetskopierar appinställningar, brandväggsregler och proxykonfigurationer till en fil.</string>
     <string name="brbs_backup_dialog_positive" translatable="true">Säkerhetskopiera</string>
     <string name="brbs_restore_dialog_title" translatable="true">Återställ säkerhetskopia</string>
     <string name="brbs_restore_dialog_message" translatable="true">Återställ appinställningar samt nätverks- och DNS-loggar från en säkerhetskopia. Appen startas om.</string>
@@ -869,7 +869,7 @@
     <string name="crypt_cleanbrowsing_family_desc" translatable="true">Blockerar åtkomst till vuxen-, pornografiska och explicita webbplatser. Det blockerar även proxy- och VPN-domäner som används för att kringgå filtren. Webbplatser med blandat innehåll (som Reddit) blockeras också. Google, Bing och YouTube är inställda på säkert läge.</string>
     <string name="crypt_adguard_desc" translatable="true">Skyddar enheten mot skadlig programvara och annat.</string>
     <string name="crypt_adguard_family_desc" translatable="true">AdGuard DNS med Safe Search och blockering av vuxeninnehåll.</string>
-    <string name="crypt_quad9_security_desc" translatable="true">Quad9 (anycast) DNSSEC/ingen loggning/inget filter 9.9.9.9 – 149.112.112.9 – 149.112.112.112</string>
+    <string name="crypt_quad9_security_desc" translatable="true">Quad9 (anycast) DNSSEC/ingen loggning/filter 9.9.9.9 – 149.112.112.9 – 149.112.112.112</string>
     <string name="crypt_quad9_desc" translatable="true">Quad9 (anycast) DNSSEC/ingen loggning/inget filter 9.9.9.10 – 149.112.112.10</string>
     <string name="crypt_relay_netherlands" translatable="true">Anonymiserat DNS-relä i Nederländerna</string>
     <string name="crypt_relay_france" translatable="true">Anonymiserat DNS-relä i Paris, Frankrike, tillhandahållet av https://cryptostrom.is/.</string>
@@ -914,7 +914,7 @@
     <string name="hybrid_mode_with_proxy_notification_title" translatable="true">Skyddad! Ansluten till DNS, brandvägg och proxy.</string>
     <string name="settings_connectivity_checks" translatable="true">Utför anslutningskontroller</string>
     <string name="settings_connectivity_checks_desc" translatable="true">Anslutningskontroller skickas för att fastställa nåbarhet.</string>
-    <string name="dc_proxy_dns_heading" translatable="true">Proxyanvänd aldrig DNS</string>
+    <string name="dc_proxy_dns_heading" translatable="true">Använd aldrig proxy för DNS</string>
     <string name="dc_proxy_dns_desc" translatable="true">Proxya inte DNS via alltid på-WireGuard, SOCKS5- eller HTTP-proxyer.</string>
     <string name="toast_allow_bypass_disabled" translatable="true">%1$s är inaktiverat eftersom proxyservrar är aktiva</string>
     <string name="lbl_unselected" translatable="true">Inte vald</string>
@@ -967,7 +967,7 @@
     <string name="wireguard_disable_failure_relay" translatable="true">”Relay WireGuard” kan inte stängas av</string>
     <string name="config_invalid_desc" translatable="true">Ogiltig WireGuard-konfiguration</string>
     <string name="console_log_title" translatable="true">Apploggar</string>
-    <string name="console_log_desc" translatable="true">Loggar kan innehålla känslig information.</string>
+    <string name="console_log_desc" translatable="true">Loggar kan innehålla känslig information. Loggningen är aktiv i högst 3 timmar. Därefter återställs loggnivån till enbart fel om en mer utförlig nivå hade angetts.</string>
     <string name="do_not_randomize_listen_port_title" translatable="true">Slumpa inte WireGuards lyssningsport</string>
     <string name="do_not_randomize_listen_port_desc" translatable="true">Behåll WireGuards lyssningsportar fasta (utan slumpning) i avancerat läge.</string>
     <string name="endpoint_independent_mapping_title" translatable="true">Mappning oberoende av slutpunkt</string>
@@ -1028,7 +1028,7 @@
     <string name="smart_dns" translatable="true">Smart DNS</string>
     <string name="processing_dialog_title" translatable="true">Bearbetar</string>
     <string name="processing_dialog_desc" translatable="true">Vänta medan begäran bearbetas.</string>
-    <string name="smart_dns_desc" translatable="true"><i>Smart DNS</i> använder slumpmässigt någon av dessa DNS-resolvrar:</string>
+    <string name="smart_dns_desc" translatable="true">Väljer automatiskt rätt DNS utifrån dina valda filter</string>
     <string name="hop_error_toast_msg_3" translatable="true">Inaktivera Endast mobilt eller SSID för att använda reläer</string>
     <string name="wg_mobile_only_hop_err" translatable="true">Läget endast mobilt stöds inte för reläer</string>
     <string name="univ_delete_domain_dialog_title" translatable="true">Ta bort alla domänregler?</string>
@@ -1081,7 +1081,7 @@
     <string name="settings_tunnel_metered_desc" translatable="true">Markera Rethinks VPN-tunnel som ett nätverk med datatak för att uppmuntra appar att använda mindre data. Observera: Detta kan få appar att pausa stora uppladdningar och hämtningar, till exempel säkerhetskopior.</string>
     <string name="stability_program_toast" translatable="true">Ansluten till <i>stabilitetsprogrammet</i> för <i>experimentella funktioner</i>.</string>
     <string name="dns_record_types_auto_mode_status" translatable="true">Automatiskt (alla typer)</string>
-    <string name="hsf_vpn_dialog_message" translatable="true">Rethink behöver behörighet för att konfigurera ett lokalt VPN och därmed kryptera enhetens DNS-förfrågningar, övervaka nätverk och tillämpa brandväggsregler.\n\nWi-Fi-baserad proxyautomatisering kräver platsbehörighet för att identifiera det anslutna Wi-Fi-nätverket (SSID). Behörigheten begärs bara när du aktiverar funktionen.\n\nRethink samlar inte in information och övervakar dig inte på något sätt.</string>
+    <string name="hsf_vpn_dialog_message" translatable="true">Rethink använder en lokal VPN-tunnel på enheten för att kryptera DNS, övervaka anslutningar och tillämpa brandväggsregler. Trafiken skickas inte till en fjärransluten VPN-server om du inte aktiverar RPN eller konfigurerar en proxy.</string>
     <string name="stability_program_snackbar_msg" translatable="true">Stabilitetsprogram aktiverat</string>
     <string name="stability_program_snackbar_disable" translatable="true">Ångra</string>
     <plurals name="server_count">
@@ -1089,7 +1089,490 @@
         <item quantity="other">%1$d platser</item>
     </plurals>
     <plurals name="peer_count">
-        <item quantity="one">%d peer</item>
-        <item quantity="other">%d peers</item>
+        <item quantity="one">%d motpart</item>
+        <item quantity="other">%d motparter</item>
+    </plurals>
+    <string name="slide_2_title" translatable="true">Välkommen</string>
+    <string name="notification_action_dns_mode" translatable="true">DNS</string>
+    <string name="notification_action_dns_firewall_mode" translatable="true">DNS och brandvägg</string>
+    <string name="dns_mode_info_title" translatable="true">DNS</string>
+    <string name="hybrid_mode_info_title" translatable="true">DNS och brandvägg</string>
+    <string name="default_dns_name" translatable="true">RDNS Standard</string>
+    <string name="about_mail_to" translatable="true">hello@celzero.com</string>
+    <string name="about_mail_to_string" translatable="true">mailto:</string>
+    <string name="about_mail_subject" translatable="true">[Rethink]:</string>
+    <string name="about_mail_bugreport_subject" translatable="true">[Rethink]: Felrapport</string>
+    <string name="contributors_list" translatable="true"><![CDATA[<i>Rethink Open Source Project</i> finns tack vare dessa volontärer som ägnar otaliga timmar åt utvecklingen.<br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>🛡️ Android app <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/anthonyryan1">Anthony Ryan</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/arifpedia">Arif Budiman</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/BayLee4">BayLee4</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Coding-Young">Coding-Young</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Ch4t4r">Ch4t4r</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Crissal1995">Crissal1995</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/samthesamman">CodingAttack</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/dsremo">dsremo</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/fernandovelarde559-maker">fernandovelarde559-maker</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/fluffylenny">fluffylenny</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/HrBDev">HrBDev</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/hussainmohd-a">hussainmohd-a</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ignoramous">ignoramous</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ironveil">ironveil</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/jfdl1991">jfdl1991</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/LeoPrissberg">LeoPrissberg</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/majcosta">majcosta</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/markwmuller">markwmuller</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/mohammaduvez">Mohammaduvez</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/mvanhorn">Matt Van Horn</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Mygod">Mygod</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Poussinou">Poussinou</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/pjosingh">pjosingh</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/RazzoR023">RazzoR023</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/RohitSurwase">RohitSurwase</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/rootshel">rootshel</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ayeeeruben">Ruben</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ShantanuVichare">Shantanu</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Uldiniad">Uldiniad</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/VASHvic">VASHvic</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/yurtpage">yurtpage</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/weedy">weedy</a><br/> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/WhoIsDevelop">WhoIsDevelop</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>🚂 Network engine <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/alalamav">alalamav</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/bemasc">bemasc</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/dmcardle">dmcardle</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/fortuna">fortuna</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ignoramous">ignoramous</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/PeterDaveHello">PeterDaveHello</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/santhosh-ponnusamy">santhosh-ponnusamy</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/SeanBurford">SeanBurford</a><br/> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/weedy">weedy</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>📚 Resolver <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ahmed-tasaly">ahmed-tasaly</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/amithm7">amithm7</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/arfshl">arfshl</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/badmojr">badmojr</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/bongochong">bongochong</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/elliotwutingfeng">elliotwutingfeng</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/georgyo">georgyo</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/GiddyGoatGaming">GiddyGoatGaming</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/Harish-Narayan">Harish-Narayan</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/ignoramous">ignoramous</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/JakeChampion">JakeChampion</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/MasterKia">MasterKia</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/mtxadmin">mtxadmin</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/neneeen">neneeen</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/PeterDaveHello">PeterDaveHello</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/santhosh-ponnusamy">santhosh-ponnusamy</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/shruuub">shruuub</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/shuvashish76">shuvashish76</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>⚜ Community mods <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/amithm7">amithm7</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/TronSlayer">Andersen</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/ppatra">ppatra</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 <a href="https://t.me/InFamous23">InFamous23</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/TheTr1ckst3r">TheTr1ckst3r</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/Ch4t4r">Ch4t4r</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/Billi_ance">Billi_ance</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://t.me/kaliangel">kaliangel</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/PoneyClairDeLune">PoneyClairDeLune</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>📌 Geo-IP <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://db-ip.com">db-ip.com</a> / <a href="https://ipinfo.io/lite">IPinfo Lite</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>❇ Translations <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://weblate.org/en/">Weblate</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>🦆 Icons <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/celzero/rethink-app/issues/346">Icons</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<br/>📦 Build servers <br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://jitpack.io/">JitPack</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://github.com/">GitHub</a> /\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020<a href="https://central.sonatype.com/">Sonatype</a><br/>\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="dns_btm_sheet_dialog_message" translatable="true"><Data><![CDATA[ <h3><u><font size="8">%1$s</font></u>: %2$s blocklistor</h3>%3$s.<br/><br/>]]></Data></string>
+    <string name="dns_btm_sheet_dialog_ips" translatable="true"><Data><![CDATA[ %1$s %2$s <br/>]]></Data></string>
+    <string name="dns_proxy_dialog_message" translatable="true">Appnamn: %1$s\n\nIP-adress: %2$s\n\nPortnummer: %3$s</string>
+    <string name="dns_proxy_dialog_message_no_app" translatable="true">IP-adress: %1$s\n\nPortnummer: %2$s</string>
+    <string name="cd_blocked_initial" translatable="true">B</string>
+    <string name="cd_no_rule_initial" translatable="true">N</string>
+    <string name="ci_bypass_universal_initial" translatable="true">BU</string>
+    <string name="ci_trust_initial" translatable="true">T</string>
+    <string name="ci_blocked_initial" translatable="true">B</string>
+    <string name="ci_no_rule_initial" translatable="true">N</string>
+    <string name="radio_sky_btn" translatable="true">⛅ Sky</string>
+    <string name="radio_max_btn" translatable="true">🪂 Max</string>
+    <string name="wireguard_apps_proxy_map_desc" translatable="true">del av %1$s</string>
+    <string name="wg_apps_dialog_title_include" translatable="true">Inkludera %1$s appar</string>
+    <string name="wg_apps_dialog_title_exclude" translatable="true">Undanta %1$s appar</string>
+    <string name="wireguard_disable_title" translatable="true">Stoppa WireGuard</string>
+    <string name="wireguard_disable_message" translatable="true">Stoppa alla aktiva WireGuard-VPN:er?</string>
+    <string name="adv_tasker_dialog_instructions" translatable="true">Instruktioner:\n Obligatoriska tillägg i sändningen:\n • Nyckel: sender\n • Värde: paketnamnet för den anropande appen\n\n Exempel: key:sender value:com.termux\n\n Åtgärder som stöds:\n • Starta VPN – com.celzero.bravedns.intent.action.VPN_START\n • Stoppa VPN – com.celzero.bravedns.intent.action.VPN_STOP\n\n WireGuard-åtgärder (kräver att WireGuard-automatisering är aktiverad ovan;\n extra nyckel: wg_ids – kommaseparerade ID:n för WireGuard-konfigurationer, t.ex. 1,3):\n • Starta WireGuard – com.celzero.bravedns.intent.action.WG_START\n • Stoppa WireGuard – com.celzero.bravedns.intent.action.WG_STOP\n • Pausa WireGuard – com.celzero.bravedns.intent.action.WG_PAUSE\n • Återuppta WireGuard – com.celzero.bravedns.intent.action.WG_RESUME</string>
+    <string name="tour_step_counter">%1$d av %2$d</string>
+    <string name="tour_btn_finish">Jag förstår</string>
+    <string name="tour_btn_skip">Hoppa över guiden</string>
+    <string name="tour_step_proxy_title" translatable="true">Proxy och routning</string>
+    <string name="lbl_plan" translatable="true">Abonnemang</string>
+    <string name="lbl_expires_on" translatable="true">Giltigt till</string>
+    <string name="lbl_cancelled" translatable="true">Avslutat</string>
+    <string name="lbl_expired" translatable="true">Utgånget</string>
+    <string name="lbl_grace_period" translatable="true">Frist</string>
+    <string name="lbl_paused" translatable="true">Pausat</string>
+    <string name="rpn_purchased_state" translatable="true">Köpt</string>
+    <string name="tour_step_rpn_desc" translatable="true">Med RPN kan du göra mer än med ett vanligt VPN. Kedja samman länder, reläservrar och privata nätverk för att bygga din egen väg till internet med större integritet, flexibilitet och kontroll.</string>
+    <string name="config_delete_all_dialog_desc" translatable="true">Är du säker på att du vill ta bort ALLA WireGuard-VPN-konfigurationer? Detta går INTE att ångra.</string>
+    <string name="config_delete_all_dialog_title" translatable="true">Ta bort alla</string>
+    <string name="lbl_saving" translatable="true">Sparar …</string>
+    <string name="fs_configure_apps_desc" translatable="true">Brandväggsregler per app och nätverkspolicy</string>
+    <string name="fs_configure_network_desc" translatable="true">VPN-tunnelläge och nätverksinställningar</string>
+    <string name="fs_configure_proxy_desc" translatable="true">Routning via WireGuard, SOCKS5 och HTTP-proxy</string>
+    <string name="fs_configure_others_desc" translatable="true">Utseende, aviseringar och mer</string>
+    <string name="fs_configure_advanced_desc" translatable="true">Utvecklarverktyg och diagnostik</string>
+    <string name="fs_configure_logs_desc" translatable="true">Granska DNS-förfrågningar och anslutningsloggar</string>
+    <string name="settings_flood_wg_desc" translatable="true">När detta är aktiverat skickas extra WireGuard-paket för att göra tunneltrafiken svårare att identifiera och blockera i begränsade nätverk.</string>
+    <string name="dc_block_unknown_heading" translatable="true">Blockera DNS från okänd källa</string>
+    <string name="dc_block_unknown_desc" translatable="true">Blockera alla DNS-förfrågningar från okända appar.</string>
+    <string name="import_rules_summary" translatable="true">Tillagda: %1$s\nUppdaterade: %2$s\nOförändrade: %3$s\nOgiltiga (överhoppade): %4$s</string>
+    <string name="lbl_bootstrap" translatable="true">Bootstrap</string>
+    <string name="ip_mismatch_notification_title" translatable="true">Nätverksprotokollen stämmer inte överens</string>
+    <string name="ip_mismatch_notification_content" translatable="true">Det valda IP-protokollet är inte tillgängligt i det aktuella nätverket. Växla till ”IPv4 och IPv6” eller ”Automatiskt” för att behålla anslutningen.</string>
+    <string name="doh_empty_state_title" translatable="true">Inga DoH-slutpunkter</string>
+    <string name="doh_empty_state_desc" translatable="true">Lägg till en DNS-over-HTTPS-slutpunkt för att komma igång.</string>
+    <string name="odoh_empty_state_title" translatable="true">Inga ODoH-slutpunkter</string>
+    <string name="odoh_empty_state_desc" translatable="true">Lägg till en Oblivious DNS-over-HTTPS-slutpunkt för att komma igång.</string>
+    <string name="dot_empty_state_title" translatable="true">Inga DoT-slutpunkter</string>
+    <string name="dot_empty_state_desc" translatable="true">Lägg till en DNS-over-TLS-slutpunkt för att komma igång.</string>
+    <string name="dns_proxy_empty_state_title" translatable="true">Inga DNS-proxyslutpunkter</string>
+    <string name="dns_proxy_empty_state_desc" translatable="true">Lägg till en DNS-proxyslutpunkt för att komma igång.</string>
+    <string name="dns_crypt_empty_state_title" translatable="true">Inga DNSCrypt-slutpunkter</string>
+    <string name="dns_crypt_empty_state_desc" translatable="true">Lägg till en DNSCrypt-slutpunkt för att komma igång.</string>
+    <string name="rethink_empty_state_title" translatable="true">Inga blocklistor hittades</string>
+    <string name="rethink_empty_state_desc" translatable="true">Hämta eller konfigurera en blocklista för att komma igång.</string>
+    <string name="settings_rinr_btmsht_title" translatable="true">Loopback (experimentellt)</string>
+    <string name="settings_rinr_btmsht_desc" translatable="true">I loopback-läge kan Rethink dirigera om sin egen nätverkstrafik. Det innebär att Rethink kan tillämpa IP- och domänregler, universella brandväggsregler och proxyregler på sin egen trafik precis som på andra appars trafik. Även om loopback ger mer kontroll är resultatet inte alltid önskvärt.\n\nDet rekommenderas att undanta Rethink från brandväggs-, DNS- och proxyregler. Det påverkar inte nätverksövervakning eller loggning, utan bara reglerna.\n\nI loopback-läge tillämpas tills vidare inte Proxy Lockdown.</string>
+    <string name="settings_rinr_exempt_btn" translatable="true">Undanta Rethink</string>
+    <string name="app_info_rethink_warning_title" translatable="true">Varning</string>
+    <string name="app_info_rethink_warning_desc" translatable="true">Du är på väg att ändra brandväggsreglerna för Rethink. Eftersom Rethink hanterar VPN-tunneln kan tillåtelse, blockering eller isolering av dess egen trafik slå ut nätverksåtkomsten helt.</string>
+    <string name="app_info_rethink_warning_proceed" translatable="true">Jag förstår</string>
+    <string name="rethink_home_screen_warning" translatable="true">kan påverka anslutningen ⚠️</string>
+    <string name="dc_global_heading" translatable="true">Global</string>
+    <string name="build_flavor_website_degoogled" translatable="true">website-degoogled</string>
+    <string name="use_bootstrap_dns_to_bypass" translatable="true">Använd bootstrap-DNS vid kringgående</string>
+    <string name="use_bootstrap_dns_to_bypass_desc" translatable="true">När detta är aktiverat används alltid bootstrap-DNS för domäner och IP-adresser som kringgås.</string>
+    <string name="location_disclosure_title" translatable="true">Platsbehörighet för Wi-Fi-funktioner</string>
+    <string name="location_disclosure_message" translatable="true">Rethink behandlar information om Wi-Fi-nätverk (SSID/BSSID) som platsdata. Platsåtkomst i bakgrunden gör att appen automatiskt kan tillämpa proxyautomatisering när ditt Wi-Fi ändras, även om appen inte är öppen. Rethink samlar INTE in, lagrar eller delar din fysiska GPS-position.</string>
+    <string name="location_disclosure_positive" translatable="true">Fortsätt</string>
+    <string name="location_disclosure_negative" translatable="true">Inte nu</string>
+    <string name="sponsor_continue" translatable="true">Fortsätt</string>
+    <string name="rpn_recovery_title" translatable="true">Det gick inte att läsa in servern</string>
+    <string name="rpn_recovery_desc" translatable="true">Vi kunde inte registrera eller hämta servern. Kontrollera att VPN är anslutet och försök igen. Om det fortfarande misslyckas, ta bort servern och lägg till den igen.</string>
+    <string name="hsf_local_network_permission_dialog_heading" translatable="true">Behörighet för lokalt nätverk</string>
+    <string name="hsf_local_network_permission_dialog_message" translatable="true">%1$s behöver behörighet för lokalt nätverk för att vissa funktioner ska fungera. VPN har inaktiverats. Bevilja behörigheten i appinställningarna och försök igen.</string>
+    <string name="wireguard_dns_mode_conflict" translatable="true">WireGuard kan inte aktiveras i läget enbart DNS. Växla till Brandvägg eller DNS och brandvägg.</string>
+    <string name="wireguard_one_wg_active_conflict" translatable="true">En aktiv One-WireGuard-konfiguration används. Inaktivera den först för att använda enskilda WireGuard-konfigurationer.</string>
+    <string name="wireguard_invalid_config_title" translatable="true">Ogiltig WireGuard-konfiguration</string>
+    <string name="wireguard_invalid_config_message" translatable="true">Den valda WireGuard-konfigurationen är ogiltig eller saknas. Redigera eller importera den igen och försök på nytt.</string>
+    <string name="wireguard_replaced_active_config" translatable="true">Ersatte den tidigare aktiva WireGuard-konfigurationen</string>
+    <string name="rpn_desc_one" translatable="true">Obegränsad bandbredd • fler än 100 städer</string>
+    <string name="rpn_desc_two" translatable="true">Anslut till upp till 5 städer samtidigt</string>
+    <string name="rpn_desc_three" translatable="true">Surfning utan annonser</string>
+    <string name="rpn_desc_four" translatable="true">Flera hopp • dubbel kryptering</string>
+    <string name="settings_log_lifespan_heading" translatable="true">Loggarnas livslängd</string>
+    <string name="settings_log_lifespan_desc_default" translatable="true">7 dagar (standard)</string>
+    <string name="settings_log_lifespan_dialog_option_0" translatable="true">1 timme</string>
+    <string name="settings_log_lifespan_dialog_option_1" translatable="true">3 timmar</string>
+    <string name="settings_log_lifespan_dialog_option_2" translatable="true">6 timmar</string>
+    <string name="settings_log_lifespan_dialog_option_3" translatable="true">12 timmar</string>
+    <string name="settings_log_lifespan_dialog_option_4" translatable="true">1 dag</string>
+    <string name="settings_log_lifespan_dialog_option_5" translatable="true">3 dagar</string>
+    <string name="settings_log_lifespan_dialog_option_6" translatable="true">7 dagar</string>
+    <string name="lbl_notes" translatable="true">Anteckningar</string>
+    <string name="hint_notes" translatable="true">Lägg till anteckningar om appen</string>
+    <string name="ctbs_note_char_counter" translatable="true">%1$d/%2$d</string>
+    <string name="ctbs_app_notes_too_long" translatable="true">Anteckningarna får innehålla högst 500 tecken</string>
+    <string name="ctbs_app_notes_save_failed" translatable="true">Det gick inte att spara anteckningarna</string>
+    <string name="fapps_filter_sort_heading" translatable="true">Sortera efter</string>
+    <string name="fapps_filter_sort_name" translatable="true">Namn</string>
+    <string name="fapps_filter_sort_package" translatable="true">Paketnamn</string>
+    <string name="fapps_filter_sort_uid" translatable="true">UID</string>
+    <string name="bsct_allow_reason" translatable="true">%1$s</string>
+    <string name="lbl_unknown" translatable="true">Okänd</string>
+    <string name="lbl_on" translatable="true">På</string>
+    <string name="lbl_off" translatable="true">Av</string>
+    <string name="log_activity_conn_count" translatable="true">%1$d anslutningar</string>
+    <string name="log_activity_interval_empty" translatable="true">Ingen aktivitet registrerades under perioden</string>
+    <string name="logs_card_grid_desc" translatable="true">Aktivitetsruta, tryck för att visa detaljer</string>
+    <string name="restore_defaults_dialog_title" translatable="true">Återställ standardinställningarna?</string>
+    <string name="restore_defaults_dialog_message" translatable="true">Alla inställningar på den här skärmen återställs till standardvärdena. Åtgärden kan inte ångras.</string>
+    <string name="restore_defaults_success_toast" translatable="true">Standardinställningarna har återställts</string>
+    <string name="lbl_unselect_all" translatable="true">avmarkera alla</string>
+    <string name="hsf_dns_mode_off_indicator" translatable="true">DNS · av</string>
+    <string name="hsf_firewall_mode_off_indicator" translatable="true">Brandvägg · av</string>
+    <string name="hsf_proxy_off_indicator" translatable="true">Proxy inaktiv</string>
+    <string name="logs_card_heatmap_window" translatable="true">Senaste 24 timmarna</string>
+    <string name="hsf_vpn_lockdown_prepare_failure" translatable="true">Rethink kan inte starta när en annan app är inställd som alltid-på-VPN med ”Blockera anslutningar utan VPN” (låst läge). Ändra VPN-inställningarna för att fortsätta.</string>
+    <string name="cd_doh_dialog_resolver_ip" translatable="true">IP-adress för resolver (valfritt)</string>
+    <string name="ci_dialog_error_invalid_cidr" translatable="true">Ogiltig CIDR. IP-intervall (t.ex. 1.1.1.1-55) och jokertecken som inte är justerade stöds inte. Använd CIDR-notation som 1.1.1.0/24.</string>
+    <string name="notif_download_progress_content" translatable="true">Hämtning pågår … %1$d%%</string>
+    <string name="notif_download_processing_content" translatable="true">Verifierar hämtade filer …</string>
+    <string name="dns_list_item_select_cd" translatable="true">Välj %1$s</string>
+    <string name="dns_list_item_selected_cd" translatable="true">%1$s, vald</string>
+    <string name="ssv_insights_no_active_conns" description="Shown in the insights view when there are no active connections." translatable="true">Inga aktiva anslutningar</string>
+    <string name="ssv_insights_no_data" description="Shown in the insights view when a stats section has no data for the selected period." translatable="true">Inga data ännu</string>
+    <string name="ssv_insights_no_country_data" description="Shown in the insights view when there is no country information for the selected period." translatable="true">Inga landsdata ännu</string>
+    <string name="cd_stats_switch_to_insights" description="Content description for the button that switches the stats screen to the insights view." translatable="true">Växla till insiktsvyn</string>
+    <string name="cd_stats_switch_to_list" description="Content description for the button that switches the stats screen to the list view." translatable="true">Växla till listvyn</string>
+    <string name="cd_stats_country_map" description="Content description for the offline world map shown in the insights view." translatable="true">Världskarta över de mest kontaktade länderna</string>
+    <string name="download_err_network" translatable="true">Nätverksanslutningen krånglar. Kontrollera internetanslutningen och försök igen.</string>
+    <string name="download_err_storage" translatable="true">Otillräckligt utrymme eller lagringsfel. Kontrollera enhetens lagring.</string>
+    <string name="download_err_system_manager" translatable="true">Ett fel uppstod i Androids hämtningshanterare. Prova Rethinks hämtare.</string>
+    <string name="download_err_validation" translatable="true">Blocklistan kunde inte verifieras eller bearbetas. Den kan vara skadad.</string>
+    <string name="download_err_internal" translatable="true">Ett internt fel uppstod. Försök igen senare.</string>
+    <string name="download_err_flavor_not_supported" translatable="true">Lokal blocklista är inte tillgänglig för den här varianten.</string>
+    <string name="download_switch_to_system" translatable="true">Använd systemets hämtare</string>
+    <string name="download_inapp_vpn_toast" translatable="true">VPN är aktiverat och hämtaren i appen används för den här hämtningen.</string>
+    <string name="qs_relay_enabled_toast" translatable="true">Relä aktiverat för alla platser</string>
+    <string name="qs_relay_disabled_toast" translatable="true">Relä inaktiverat för alla platser</string>
+    <string name="qs_relay_no_locations_toast" translatable="true">Välj en plats för att aktivera relä</string>
+    <string name="qs_relay_failure_toast" translatable="true">Det gick inte att uppdatera relä för %1$d platser</string>
+    <string name="qs_relay_automation_dialog_title" translatable="true">Varning om automatisering</string>
+    <string name="qs_relay_automation_dialog_message" translatable="true">Eftersom alla andra aktiva platser kommer att använda relä via Automatiskt tillämpas dess automatisering på alla andra platser. Vill du fortsätta?</string>
+    <string name="rpn_bypass_apps_count" translatable="true">%1$d appar undantagna</string>
+    <string name="rpn_bypass_apps_none" translatable="true">Inga appar undantagna</string>
+    <string name="rpn_bypass_all_dialog_title" translatable="true">Undanta alla appar?</string>
+    <string name="rpn_bypass_all_dialog_desc" translatable="true">Alla listade appar kommer att kringgå proxyservrar.</string>
+    <string name="rpn_bypass_none_dialog_title" translatable="true">Ta bort alla undantagna appar?</string>
+    <string name="rpn_bypass_none_dialog_desc" translatable="true">Alla appar routas genom proxyservrar igen.</string>
+    <string name="rpn_bypass_positive" translatable="true">Kringgå</string>
+    <string name="rpn_bypass_search_hint" translatable="true">Sök appar</string>
+    <string name="rpn_stats_downloaded" translatable="true">Hämtat</string>
+    <string name="rpn_stats_uploaded" translatable="true">Uppladdat</string>
+    <string name="rpn_stats_connections" translatable="true">Anslutningar</string>
+    <string name="rpn_stats_top_apps" translatable="true">Främsta appar · senaste 24 timmarna</string>
+    <string name="rpn_stats_view_logs" translatable="true">Visa anslutningsloggar</string>
+    <string name="rpn_stats_empty" translatable="true">Inga anslutningar har gått via valda servrar de senaste 24 timmarna.</string>
+    <string name="rpn_stats_no_active_proxy" translatable="true">Starta Rethink för att se proxystatistik</string>
+    <string name="rpn_stats_conn_count" translatable="true">%1$s anslutningar</string>
+    <string name="lbl_enable" translatable="true">Aktivera</string>
+    <string name="lbl_app_rules" translatable="true">Appregler</string>
+    <string name="bsct_meta_destination" translatable="true">Mål</string>
+    <string name="bsct_meta_activity" translatable="true">Aktivitet</string>
+    <string name="bsct_meta_info" translatable="true">Info</string>
+    <string name="hsf_rules_univ_label" translatable="true">universella brandväggsregler</string>
+    <string name="hsf_rules_ip_label" translatable="true">universella IP-regler</string>
+    <string name="hsf_rules_dom_label" translatable="true">universella domänregler</string>
+    <string name="hsf_rules_pager_desc" translatable="true">Svep för att se universella brandväggs-, IP- och domänregler</string>
+    <string name="logs_card_apps_hint_allowed" translatable="true">Data som dina mest aktiva appar använt · senaste 24 timmarna</string>
+    <string name="logs_card_apps_hint_blocked" translatable="true">Appar med flest blockerade försök · senaste 24 timmarna</string>
+    <string name="logs_card_apps_count_label_allowed" translatable="true">använda data</string>
+    <string name="logs_card_apps_count_label_blocked" translatable="true">blockerat</string>
+    <string name="logs_card_apps_totals" translatable="true">%1$s Wi-Fi · %2$s mobilt</string>
+    <string name="logs_card_apps_empty" translatable="true">Inget att visa ännu</string>
+    <string name="logs_card_apps_legend_wifi" translatable="true">Wi-Fi</string>
+    <string name="logs_card_apps_legend_mobile" translatable="true">Mobilt</string>
+    <string name="logs_card_pager_desc" translatable="true">Svep för att växla mellan aktivitet, främsta appar och trafikhistorik</string>
+    <string name="logs_card_disabled_logs_hint" translatable="true">Aktivera loggar för att se din senaste aktivitet</string>
+    <string name="dns_btm_blocked" translatable="true">blockerade %1$s</string>
+    <string name="dns_btm_resolved_anonymously" translatable="true">löste anonymt %1$s</string>
+    <string name="dns_btm_info_via" translatable="true">%1$s via %2$s</string>
+    <string name="dns_btm_info_on_device" translatable="true">på enheten</string>
+    <string name="bsdl_meta_resolver" translatable="true">Resolver</string>
+    <string name="bsdl_meta_query_type" translatable="true">Förfrågetyp</string>
+    <string name="bsdl_open_domain_connections" translatable="true">Öppna domänanslutningar</string>
+    <string name="bsdl_meta_app" translatable="true">App</string>
+    <string name="bsdl_meta_response" translatable="true">Svar</string>
+    <string name="bsdl_meta_alias" translatable="true">Alias</string>
+    <string name="bsdl_meta_region" translatable="true">Region</string>
+    <string name="bsdl_rule_scope_app_title" translatable="true">För den här appen</string>
+    <string name="bsdl_rule_scope_app_title_fmt" translatable="true">För %1$s</string>
+    <string name="bsdl_rule_scope_global_title" translatable="true">För alla appar</string>
+    <string name="bsdl_rule_status_none" translatable="true">Ingen regel</string>
+    <string name="bsdl_rule_status_blocked" translatable="true">Blockerad</string>
+    <string name="bsdl_rule_status_trusted" translatable="true">Betrodd</string>
+    <string name="download_update_dialog_message_play" translatable="true">En ny version av appen finns på Google Play. Vill du uppdatera?</string>
+    <string name="pcap_mode_section_title" translatable="true">Insamlingsläge</string>
+    <string name="pcap_files_section_title" translatable="true">Insamlade filer</string>
+    <string name="pcap_empty_state" translatable="true">Inga PCAP-filer ännu. Filer som skapas vid paketinsamling visas här.</string>
+    <string name="pcap_delete_file_confirmation" translatable="true">Ta bort %1$s?</string>
+    <string name="pcap_delete_all_confirmation" translatable="true">Ta bort alla insamlade PCAP-filer? Eventuell aktiv insamling stoppas.</string>
+    <string name="pcap_file_delete_failed_toast" translatable="true">Det gick inte att ta bort %1$s</string>
+    <string name="pcap_active_file_label" translatable="true">Aktiv insamling</string>
+    <string name="pcap_view_file_desc" translatable="true">Visa PCAP-fil</string>
+    <string name="pcap_open_failed_toast" translatable="true">Kunde inte öppna</string>
+    <string name="pcap_open_folder" translatable="true">Öppna mapp</string>
+    <string name="pcap_files_desc" translatable="true">Paketinsamlingen är aktiv i högst 3 timmar. Därefter stoppas och stängs den av.</string>
+    <string name="dc_use_sys_dns_captive_heading" translatable="true">Använd system-DNS på inloggningsportaler</string>
+    <string name="dc_use_sys_dns_captive_desc" translatable="true">Använd system-DNS för att slå upp domäner tills inloggningen på nätverksportalen är klar.</string>
+    <string name="ada_insights_uploaded" description="Label for the total upload volume of a single app in the app info insights view." translatable="true">Uppladdat</string>
+    <string name="ada_insights_downloaded" description="Label for the total download volume of a single app in the app info insights view." translatable="true">Hämtat</string>
+    <string name="bsac_universal_rule_hint" translatable="true">En universell regel finns för den här domänen eller IP-adressen.</string>
+    <string name="bsdl_open_app_info" translatable="true">Öppna appinformation</string>
+    <string name="brbs_no_file_picker_backup" translatable="true">Ingen filväljare är tillgänglig och det går inte att skriva till appens lagring. Säkerhetskopian sparades inte.</string>
+    <string name="brbs_backup_saved_app_folder_warning" translatable="true">Säkerhetskopian sparas i %1$s. Filer här tas bort om appen avinstalleras.</string>
+    <string name="brbs_no_file_picker_restore" translatable="true">Ingen filväljare är tillgänglig på enheten.</string>
+    <string name="brbs_restore_folder_empty" translatable="true">Ingen %1$s-säkerhetskopia hittades i %2$s. Kopiera säkerhetskopian dit och försök igen.</string>
+    <string name="brbs_restore_pick_file_title" translatable="true">Välj säkerhetskopia</string>
+    <string name="brbs_restore_pick_source_title" translatable="true">Återställ säkerhetskopia</string>
+    <string name="brbs_restore_pick_source_browse" translatable="true">Bläddra bland filer</string>
+    <string name="brbs_restore_pick_source_app_folder" translatable="true">Från appmappen</string>
+    <string name="brbs_backup_restore_in_progress" translatable="true">Säkerhetskopiering eller återställning pågår redan</string>
+    <string name="ssv_blocklists_heading" description="This label will appear on the stats screen as a header for the domains blocked per blocklist." translatable="true">Mest blockerade av blocklistor</string>
+    <string name="ssv_blocklist_summary" description="Shows a blocklist name with the number of its tag sets that blocked domains, e.g. 'ads.example · 3 lists'." translatable="true">%1$s · %2$d listor</string>
+    <string name="ssv_filter_heading" description="Accessibility label for the stats filter chip row that toggles which sections are shown." translatable="true">Filtrera avsnitt</string>
+    <string name="ssv_filter_providers" description="Filter chip label on the stats screen to show or hide the ASN/provider sections." translatable="true">Leverantörer</string>
+    <string name="ssv_filter_countries" description="Filter chip label on the stats screen to show or hide the country sections." translatable="true">Länder</string>
+    <string name="ssv_filter_domains" description="Filter chip label on the stats screen to show or hide the domain sections." translatable="true">Domäner</string>
+    <string name="ssv_filter_blocklist" description="Filter chip label on the stats screen to show or hide the blocklist section." translatable="true">Blocklistor</string>
+    <string name="ssv_filter_ips" description="Filter chip label on the stats screen to show or hide the IP sections." translatable="true">IP-adresser</string>
+    <string name="wireguard_duplicate_keys_warning_title" translatable="true">Dubbla WireGuard-nycklar</string>
+    <string name="wireguard_duplicate_keys_warning" translatable="true">Den här WireGuard-konfigurationens nycklar används redan av en annan aktiv WireGuard-konfiguration. Om du fortsätter kan båda få anslutningsproblem.</string>
+    <string name="conn_id_logs_empty" translatable="true">Inga loggar hittades för anslutningen</string>
+    <string name="tasker_allowed_apps_title" translatable="true">Tillåtna appar</string>
+    <string name="tasker_intent_reference_title" translatable="true">Referens för intents</string>
+    <string name="tasker_wg_automation_title" translatable="true">WireGuard-automatisering</string>
+    <string name="tasker_wg_automation_desc" translatable="true">Tillåt betrodda appar att starta, stoppa, pausa och återuppta WireGuard-konfigurationer med ID. När detta är aktiverat styrs automatiseringen (endast mobilt/SSID) av den externa appen i stället för av appen.</string>
+    <string name="wg_automation_tasker_managed" translatable="true">Hanteras av en extern app, till exempel Tasker. Automatiseringen i appen är avstängd för den här konfigurationen.</string>
+    <string name="notif_channel_wg_automation" translatable="true">WireGuard-automatisering</string>
+    <string name="notif_channel_desc_wg_automation" translatable="true">Avisera när en extern automatiseringsapp inte kunde starta, stoppa, pausa eller återuppta WireGuard</string>
+    <string name="wg_automation_notif_title" translatable="true">WireGuard-automatisering</string>
+    <string name="wg_automation_notif_item" translatable="true">Konfiguration #%1$d: %2$s</string>
+    <string name="wg_automation_notif_more" translatable="true">…och %1$d till</string>
+    <string name="wg_automation_action_start" translatable="true">starta</string>
+    <string name="wg_automation_action_stop" translatable="true">stoppa</string>
+    <string name="wg_automation_action_pause" translatable="true">pausa</string>
+    <string name="wg_automation_action_resume" translatable="true">återuppta</string>
+    <string name="wg_automation_action_failed" translatable="true">Åtgärden misslyckades, försök igen</string>
+    <string name="qs_remote_service_label" translatable="true">Anslut</string>
+    <string name="rpn_remote_service_title" translatable="true">Anslut valfri enhet</string>
+    <string name="rpn_remote_service_start" translatable="true">Starta tjänst</string>
+    <string name="rpn_remote_service_waiting" translatable="true">Väntar på anslutning …</string>
+    <string name="rpn_remote_service_not_ok" translatable="true">Kan inte nås</string>
+    <string name="rpn_remote_service_no_addr" translatable="true">Det gick inte att fastställa adressen</string>
+    <string name="recent_routed_apps_title" translatable="true">Appar med nylig trafik via servern</string>
+    <string name="recent_routed_apps_empty" translatable="true">Inga appar har routats via den här servern ännu.</string>
+    <string name="recent_routed_conn_count" translatable="true">%1$s anslutningar</string>
+    <string name="recent_routed_apps_hint" translatable="true">Undantagna appar kringgår alla proxyservrar</string>
+    <string name="recent_routed_app_excluded" translatable="true">%1$s undantogs från alla proxyservrar</string>
+    <string name="recent_routed_app_included" translatable="true">Routar %1$s via proxyservrar igen</string>
+    <string name="recent_routed_view_logs" translatable="true">Visa alla loggar</string>
+    <string name="tv_open_action" translatable="true">Öppna ›</string>
+    <string name="tv_rpn_stats_title" translatable="true">RPN-statistik</string>
+    <string name="tv_rpn_stats_subtitle_fmt" translatable="true">RPN-trafik de senaste %1$d timmarna.</string>
+    <string name="tv_rpn_stats_top_apps_fmt" translatable="true">Främsta appar (senaste %1$d timmarna)</string>
+    <string name="tv_rpn_stats_empty_fmt" translatable="true">Ingen RPN-trafik registrerades de senaste %1$d timmarna.</string>
+    <string name="tv_rpn_stats_logs_subtitle" translatable="true">Visa enskilda RPN-anslutningar.</string>
+    <string name="tv_rpn_stats_window_fmt" translatable="true">%1$d h</string>
+    <string name="copy_failed_toast" translatable="true">Det gick inte att kopiera till urklipp</string>
+    <string name="rpn_remote_service_subtitle" translatable="true">Dela RPN-servrar över Wi-Fi</string>
+    <string name="rpn_remote_service_mode_both" translatable="true">Båda</string>
+    <string name="rpn_remote_service_caption_socks5" translatable="true">Fungerar med de flesta appar och webbläsare</string>
+    <string name="rpn_remote_service_caption_http" translatable="true">HTTP/HTTPS-proxy för webbläsare och appar</string>
+    <string name="rpn_remote_service_caption_both" translatable="true">Kör SOCKS5- och HTTP-proxyservrar tillsammans</string>
+    <string name="rpn_remote_service_hero_stopped" translatable="true">Tjänsten har stoppats</string>
+    <string name="rpn_remote_service_hero_starting" translatable="true">Startar …</string>
+    <string name="rpn_remote_service_hero_stopping" translatable="true">Stoppar …</string>
+    <string name="rpn_remote_service_hero_listening" translatable="true">Körs</string>
+    <string name="rpn_remote_service_hero_listening_hint" translatable="true">Ange adressen nedan i proxyinställningarna på din andra enhet på samma Wi-Fi.</string>
+    <string name="rpn_remote_service_failed" translatable="true">Det gick inte att starta</string>
+    <string name="lbl_wireguard_socks5" translatable="true">WireGuard och SOCKS5</string>
+    <string name="proxy_app_routed_via" translatable="true">Routas via %1$s</string>
+    <string name="proxy_app_owned_by_other_toast" translatable="true">%1$s routas redan via %2$s. Ta först bort det därifrån.</string>
+    <string name="settings_socks5_apps_btn" translatable="true">Appar (%1$s)</string>
+    <string name="socks5_server_title" translatable="true">Server</string>
+    <string name="socks5_auth_title" translatable="true">Autentisering (valfritt)</string>
+    <string name="socks5_auth_none" translatable="true">Ingen autentisering</string>
+    <string name="socks5_auth_user" translatable="true">Användarnamn: %1$s</string>
+    <string name="socks5_options_title" translatable="true">Alternativ</string>
+    <string name="socks5_forwarder_title" translatable="true">Vidarebefordrande app</string>
+    <string name="socks5_revert" translatable="true">Återställ</string>
+    <string name="socks5_discard_title" translatable="true">Förkasta osparade ändringar?</string>
+    <string name="socks5_all_apps_label" translatable="true">Alla appar</string>
+    <string name="wireguard_socks5_all_apps_conflict" translatable="true">SOCKS5 routar alla appar. Stäng först av SOCKS5 eller inaktivera ”Routa alla appar”.</string>
+    <string name="socks5_uptime" translatable="true">%1$s · upp %2$s</string>
+    <string name="socks5_lockdown_loopback" translatable="true">Alltid aktiverat när Androids ”Blockera anslutningar utan VPN” är aktivt, eftersom Android blockerar appar som undantas från VPN. <u>Se VPN-inställningar</u>.</string>
+    <string name="import_rules_guide_domain" translatable="true">• Klartextfil: en domän, ett jokertecken eller en URL per rad (eller hosts-filrader som 0.0.0.0 example.com)\n• Kommentarer (# eller !) och localhost-poster ignoreras\n• Befintliga universella regler uppdateras till den valda åtgärden\n• Högst %1$s universella domänregler tillåts</string>
+    <string name="import_rules_guide_ip" translatable="true">• Klartextfil: en IP-adress, ett CIDR-intervall, ett jokertecken eller IP:port per rad\n• Exempel: 1.1.1.1, 10.0.0.0/8, 192.168.1.*, [::1]:8080\n• Kommentarer (# eller ;) och tomma rader ignoreras\n• Befintliga universella regler uppdateras till den valda åtgärden\n• Högst %1$s universella IP-regler tillåts</string>
+    <string name="import_rules_preview_summary" translatable="true">Giltiga: %1$s (nya: %2$s, befintliga: %3$s)\nDubbletter: %4$s · Ogiltiga (överhoppade): %5$s</string>
+    <string name="import_rules_limit_exceeded" translatable="true">Gränsen på %1$s universella regler har överskridits (nuvarande: %2$s, nya: %3$s).</string>
+    <string name="import_rules_err_file" translatable="true">Det gick inte att läsa klartextregler från den valda filen.</string>
+    <string name="import_rules_err_file_too_large" translatable="true">Filen är för stor för att importeras (högst %1$s universella regler tillåts).</string>
+    <string name="import_rules_err_no_valid_rules" translatable="true">Inga giltiga regler hittades i filen (%1$s överhoppade).</string>
+    <string name="import_rules_non_ascii_notice" translatable="true">Internationella domäner: %1$s konverterade, %2$s överhoppade</string>
+    <string name="settings_proxy_heading_on" translatable="true">%1$s-proxy är aktiverad</string>
+    <string name="proxy_forwarder_desc" translatable="true">Appen som kör proxyservern på enheten. Dess egen trafik skickas aldrig tillbaka till den här proxyn.</string>
+    <string name="proxy_saved_toast" translatable="true">Proxyinställningarna har sparats</string>
+    <string name="proxy_route_all_apps_title" translatable="true">Routa alla appar</string>
+    <string name="proxy_route_all_apps_desc" translatable="true">Vidarebefordra anslutningar från alla appar genom den här proxyn.</string>
+    <string name="proxy_list_subtitle_single_active" translatable="true">Endast en profil i listan kan vara aktiv åt gången</string>
+    <string name="proxy_list_empty_title" translatable="true">Inga %1$s-proxyservrar har lagts till</string>
+    <string name="proxy_list_empty_desc" translatable="true">Lägg till en proxy-slutpunkt för att routa valda appar eller all trafik.</string>
+    <string name="proxy_list_add_btn" translatable="true">Lägg till proxy</string>
+    <string name="proxy_list_switched_toast" translatable="true">Bytte till %1$s</string>
+    <string name="proxy_list_active_no_apps_warning" translatable="true">Inga appar valda. Välj appar eller aktivera ”Routa alla appar”.</string>
+    <string name="proxy_list_chip_auth" translatable="true">Autentisering</string>
+    <string name="proxy_list_chip_forwarder" translatable="true">Via %1$s</string>
+    <string name="proxy_editor_server_tip" translatable="true">Lämna namnet tomt för att använda serveradressen. Giltiga portar är 1–65535.</string>
+    <string name="proxy_editor_err_host_invalid" translatable="true">Ange ett giltigt värdnamn eller en IP-adress</string>
+    <string name="proxy_editor_save_activate" translatable="true">Spara och aktivera</string>
+    <string name="proxy_editor_delete_msg_active" translatable="true">Den här proxyn är aktiv. Om du tar bort den stängs den av och dess tilldelade appar tas bort.</string>
+    <string name="proxy_editor_delete_msg" translatable="true">Detta tar bort den sparade proxyprofilen och dess tilldelade appar.</string>
+    <string name="proxy_editor_https_not_supported" translatable="true">HTTPS-proxyadresser stöds inte. Använd http:// i stället.</string>
+    <string name="proxy_editor_save_before_apps" translatable="true">Ange först en giltig värd och port</string>
+    <string name="bootstrap_dns_unreachable_notification_title" translatable="true">Bootstrap-DNS kan inte nås</string>
+    <string name="bootstrap_dns_unreachable_notification_content" translatable="true">Bootstrap-DNS (%1$s) svarar inte, vilket kan hindra din krypterade DNS från att ansluta. Tryck för att välja en annan bootstrap-DNS.</string>
+    <string name="settings_exclude_carrier_ips_heading" translatable="true">Routa inte operatörens IP-adresser</string>
+    <string name="settings_exclude_carrier_ips_desc" translatable="true">Undanta IP-intervallen för SIM-operatörens Wi-Fi-samtal från Rethinks VPN-tunnel.</string>
+    <string name="settings_notification_activity_summary_heading" translatable="true">Aktivitetssammanfattning</string>
+    <string name="settings_notification_activity_summary_desc" translatable="true">Visa senaste dataanvändning och antal blockerade anslutningar i VPN-aviseringen</string>
+    <string name="logs_card_apps_chart_desc" translatable="true">Dataanvändning för de främsta apparna de senaste 24 timmarna, med uppladdning överst och hämtning nederst, uppdelat på Wi-Fi och mobildata. Tryck på en stapel för att granska en app.</string>
+    <string name="logs_card_apps_chart_summary_desc" translatable="true">Uppladdning %1$s (%2$s). Hämtning %3$s (%4$s).</string>
+    <string name="logs_card_apps_chart_blocked_desc" translatable="true">Mest blockerade appar: %1$s blockerade försök.</string>
+    <string name="logs_card_traffic_stat_min" translatable="true">min</string>
+    <string name="logs_card_traffic_stat_avg" translatable="true">medel</string>
+    <string name="logs_card_traffic_stat_max" translatable="true">max</string>
+    <string name="logs_card_traffic_chart_desc" translatable="true">Uppladdning för hela enheten överst och hämtning nederst de senaste 24 timmarna, med lägsta, genomsnittlig och högsta trafik. Tryck på en punkt för att granska ett 10-minutersintervall.</string>
+    <string name="logs_card_traffic_chart_summary_desc" translatable="true">Uppladdning %1$s: lägst %2$s, genomsnitt %3$s, högst %4$s. Hämtning %5$s: lägst %6$s, genomsnitt %7$s, högst %8$s.</string>
+    <string name="notif_traffic_last_window" translatable="true">Senaste %1$s: %2$s</string>
+    <string name="notif_traffic_trend_quiet" translatable="true">Lugnt</string>
+    <string name="notif_traffic_trend_normal" translatable="true">Normalt</string>
+    <string name="notif_traffic_blocked_10m_delta" translatable="true">%1$s senaste 10 min</string>
+    <string name="fapps_installed_apps_perm_banner_msg" translatable="true">Vissa installerade appar kan vara dolda av enheten. Bevilja behörigheten ”Läs installerade appar” för att visa alla appar.</string>
+    <string name="fapps_installed_apps_perm_dialog_msg" translatable="true">%1$s behöver behörigheten ”Läs installerade appar” (Hämta installerade appar) för att visa användarinstallerade appar. Öppna Appinformation → Behörigheter, tillåt åtkomst och återvänd hit.</string>
+    <string name="cd_dialog_error_non_ascii" translatable="true">Innehåller tecken som inte stöds. Använd vanliga bokstäver, siffror, bindestreck, punkter (.) och jokertecken (*).</string>
+    <string name="cd_dialog_idn_converted_hint" translatable="true">Den internationella domänen sparas som %1$s</string>
+    <string name="brbs_include_logs_title" translatable="true">Inkludera nätverks- och DNS-loggar</string>
+    <string name="brbs_include_logs_desc" translatable="true">Av som standard för mindre och snabbare säkerhetskopior</string>
+    <string name="brbs_backup_in_progress" translatable="true">Skapar säkerhetskopia …</string>
+    <string name="brbs_restore_in_progress" translatable="true">Återställer säkerhetskopia …</string>
+    <string name="brbs_restore_complete_logs_skipped_toast" translatable="true">Återställningen är klar utan loggar, startar om appen …</string>
+    <string name="brbs_backup_complete_logs_skipped_toast" translatable="true">Säkerhetskopieringen är klar utan loggar</string>
+    <string name="brbs_err_invalid_input" translatable="true">Ingen säkerhetskopieringsfil eller destination angavs.</string>
+    <string name="brbs_err_unzip_failed" translatable="true">Den valda filen kunde inte öppnas som ett giltigt säkerhetskopieringsarkiv.</string>
+    <string name="brbs_err_unsupported_version" translatable="true">Det här säkerhetskopieringsformatet kommer från en appversion som inte stöds.</string>
+    <string name="brbs_err_newer_backup" translatable="true">Säkerhetskopian skapades av en nyare version av Rethink. Uppdatera appen och försök igen.</string>
+    <string name="brbs_err_missing_app_db" translatable="true">Arkivet saknar appens konfigurationsdatabas.</string>
+    <string name="brbs_err_corrupt_app_db" translatable="true">Säkerhetskopians databas är skadad eller ofullständig. Dina nuvarande inställningar ändrades inte.</string>
+    <string name="brbs_err_app_db_migration_failed" translatable="true">Säkerhetskopians databas kunde inte uppgraderas till den här versionen. Dina nuvarande inställningar ändrades inte.</string>
+    <string name="brbs_err_prefs_failed" translatable="true">Det gick inte att läsa eller tillämpa inställningarna från säkerhetskopian.</string>
+    <string name="brbs_err_db_swap_failed" translatable="true">Det gick inte att ersätta databasfilerna i lagringen.</string>
+    <string name="brbs_err_backup_db_failed" translatable="true">Det gick inte att ta en ögonblicksbild av appdatabasen för säkerhetskopiering.</string>
+    <string name="brbs_err_backup_zip_failed" translatable="true">Det gick inte att paketera säkerhetskopieringsarkivet.</string>
+    <string name="brbs_err_backup_write_failed" translatable="true">Det gick inte att skriva säkerhetskopian till den valda platsen.</string>
+    <string name="brbs_err_storage_full" translatable="true">Det finns inte tillräckligt med ledigt lagringsutrymme för åtgärden.</string>
+    <string name="tasker_dns_automation_title" translatable="true">DNS-automatisering</string>
+    <string name="tasker_dns_automation_desc" translatable="true">Tillåt betrodda appar att byta DNS-resolver eller uppdatera DNS-inställningar.</string>
+    <string name="notif_channel_desc_dns_automation" translatable="true">Varna när en extern automatiseringsapp inte kunde uppdatera DNS</string>
+    <string name="dns_automation_endpoint_not_found" translatable="true">DNS-servern hittades inte.</string>
+    <string name="dns_automation_setting_conflict" translatable="true">Kan inte ändras med nuvarande DNS- eller proxyinställningar.</string>
+    <string name="dns_automation_warning_desc_active" translatable="true">Externa appar kan automatiskt byta DNS-resolver och inställningar och åsidosätta manuella ändringar.</string>
+    <string name="dns_automation_warning_desc_no_apps" translatable="true">Aktiverat, men inga tillåtna appar har angetts. Externa DNS-utlösare ignoreras.</string>
+    <string name="automation_sender_note" translatable="true">Android 14 och senare verifierar automatiskt den sändande appen. Äldre versioner kräver tillägget ”sender”.</string>
+    <string name="automation_dns_set_title" translatable="true">Byt DNS</string>
+    <string name="assist_blocked_title" translatable="true">Nyligen blockerade</string>
+    <string name="assist_blocked_domains_empty" translatable="true">Inga blockerade domäner</string>
+    <string name="assist_trust_domain_universal_btn" translatable="true">Betrodda (alla)</string>
+    <string name="assist_domain_universal_scope" translatable="true">Universell regel</string>
+    <string name="assist_domain_trusted_app_toast" translatable="true">Litade på %1$s för %2$s</string>
+    <string name="assist_domain_trusted_universal_toast" translatable="true">Litade på %1$s för alla appar</string>
+    <string name="assist_blocked_domains_count" translatable="true">%d domäner</string>
+    <string name="assist_blocked_apps_count" translatable="true">%d appar</string>
+    <string name="assist_search_domains_hint" translatable="true">Filtrera domäner eller appar</string>
+    <string name="assist_search_domains_empty" translatable="true">Inga matchande domäner</string>
+    <string name="assist_show_more_count" translatable="true">Visa %d till</string>
+    <string name="assist_show_less" translatable="true">Visa färre</string>
+    <string name="assist_view_all_in_logs" translatable="true">Visa alla %d i loggarna</string>
+    <string name="assist_rules_active_count" translatable="true">%d aktiva</string>
+    <string name="assist_undo_btn" translatable="true">Ångra</string>
+    <string name="assist_domain_trust_undone_toast" translatable="true">Tilliten till %1$s har tagits bort</string>
+    <string name="fs_configure_category_protection" translatable="true">Skydd och routning</string>
+    <string name="fs_configure_category_apps_activity" translatable="true">Appar och aktivitet</string>
+    <string name="fs_configure_category_system" translatable="true">System</string>
+    <string name="rpn_remote_service_no_tunnel_hint" translatable="true">Starta Rethink VPN och anslut till Wi-Fi för att dela RPN med andra enheter.</string>
+    <string name="rpn_remote_service_no_rpn" translatable="true">Aktivera RPN först</string>
+    <string name="rpn_remote_service_no_rpn_hint" translatable="true">Aktivera RPN för att dela det med andra enheter via Wi-Fi.</string>
+    <string name="rpn_remote_service_no_wifi" translatable="true">Anslut till Wi-Fi</string>
+    <string name="rpn_remote_service_no_wifi_hint" translatable="true">Anslut till Wi-Fi för att dela RPN med andra enheter i nätverket.</string>
+    <string name="rpn_remote_service_info_action" translatable="true">Så fungerar det och så konfigurerar du det</string>
+    <string name="rpn_remote_service_info_title" translatable="true">Så fungerar fjärrtjänsten</string>
+    <string name="rpn_remote_service_info_body" translatable="true">Dela dina aktiva RPN-platser med andra enheter i samma lokala nätverk.\n\nProxytyper\n• SOCKS5: Fungerar med de flesta appar och webbläsare (TCP och UDP).\n• HTTP: Fungerar med webbläsare och appar som bara stöder HTTP/HTTPS-proxyservrar.\n\nKrav\n• Rethink VPN och RPN måste vara aktiverade.\n• Båda enheterna måste vara i samma nätverk och routern måste tillåta anslutningar mellan lokala enheter.\n• Om nätverket kopplas från stoppas delningen automatiskt.\n\nSå ansluter du\n1. Välj vilka platser du vill dela (Automatiskt är valt som standard). Ange vid behov användarnamn, lösenord eller egna portar.\n2. Starta tjänsten.\n3. Ange den visade proxyadressen i den andra enhetens proxyinställningar.</string>
+    <string name="rpn_remote_service_settings_locked_hint" translatable="true">Stoppa tjänsten för att ändra inställningarna</string>
+    <string name="rpn_remote_service_error_same_port" translatable="true">SOCKS5 och HTTP kan inte använda samma port</string>
+    <string name="rpn_remote_service_error_credentials" translatable="true">Ange både användarnamn och lösenord eller lämna båda tomma</string>
+    <string name="rpn_remote_service_notif_running_title" translatable="true">Fjärrtjänsten körs</string>
+    <string name="rpn_remote_service_notif_stopped_title" translatable="true">Fjärrtjänsten har stoppats</string>
+    <string name="rpn_remote_service_notif_stopped_wifi" translatable="true">Wi-Fi har kopplats från. Anslut till Wi-Fi igen för att starta fjärrtjänsten.</string>
+    <string name="rpn_remote_service_logs_subtitle" translatable="true">Granska fjärrenheters anslutningar</string>
+    <string name="rpn_remote_service_logs_screen_title" translatable="true">Fjärrtjänstens loggar</string>
+    <string name="rpn_remote_service_logs_search_hint" translatable="true">Sök IP-adress, värd, proxy eller ID</string>
+    <string name="rpn_remote_service_logs_empty" translatable="true">Inga loggar för fjärrtjänsten</string>
+    <string name="rpn_remote_service_logs_empty_desc" translatable="true">Anslutningar från andra enheter via fjärrtjänsten visas här.</string>
+    <string name="rpn_remote_service_logs_disabled_hint" translatable="true">Anslutningsloggning är avstängd i Inställningar. Aktivera loggar för att registrera anslutningar till fjärrtjänsten.</string>
+    <string name="rpn_remote_service_logs_clear_title" translatable="true">Rensa fjärrtjänstens loggar?</string>
+    <string name="rpn_remote_service_logs_clear_desc" translatable="true">Detta tar bort alla sparade anslutningsposter för fjärrtjänsten.</string>
+    <string name="rpn_remote_service_logs_status_closed" translatable="true">Stängd</string>
+    <string name="rpn_remote_service_logs_active_badge" translatable="true">%1$d anslutna</string>
+    <string name="rpn_remote_service_logs_client_fmt" translatable="true">Från %1$s</string>
+    <string name="rpn_remote_service_logs_unknown_target" translatable="true">Okänt mål</string>
+    <string name="rpn_remote_service_logs_unknown_client" translatable="true">Okänd klient</string>
+    <string name="rpn_remote_service_logs_detail_title" translatable="true">Anslutningsinformation</string>
+    <string name="rpn_remote_service_select_prompt" translatable="true">Välj minst en plats</string>
+    <string name="rpn_remote_service_hero_idle_hint" translatable="true">Startar både SOCKS5- och HTTP-proxyservrar över Wi-Fi för valda platser.</string>
+    <string name="rpn_remote_service_sharing_count" translatable="true">Delar %1$d av %2$d platser</string>
+    <string name="rpn_remote_service_start_count" translatable="true">Starta tjänsten (%1$d)</string>
+    <string name="rpn_remote_service_stop_all_count" translatable="true">Stoppa alla (%1$d)</string>
+    <string name="rpn_remote_service_auto_only" translatable="true">Endast automatiskt</string>
+    <string name="rpn_remote_service_ports_socks5_hint" translatable="true">SOCKS5-port</string>
+    <string name="rpn_remote_service_ports_http_hint" translatable="true">HTTP-port</string>
+    <string name="rpn_remote_service_ports_auto_helper" translatable="true">Lämna tomt för att välja port automatiskt</string>
+    <string name="rpn_remote_service_custom_ports_action" translatable="true">Konfigurera portar</string>
+    <string name="welcome_grant_and_start" translatable="true">Bevilja och starta</string>
+    <string name="welcome_perm_local_net_desc" translatable="true">Behövs för att routa lokal nätverkstrafik och nå enheter i LAN</string>
+    <string name="notif_dns_mode_lockdown_error" translatable="true">Det går inte att växla till enbart DNS medan VPN-låsning är aktiverad.</string>
+    <string name="notif_dns_mode_proxy_error" translatable="true">Det går inte att växla till enbart DNS medan en proxy är aktiv.</string>
+    <string name="dns_settings_refresh_action" translatable="true">Uppdatera DNS</string>
+    <string name="dns_settings_system_info_action" translatable="true">DNS-information för nätverket</string>
+    <string name="compose_rule_edit" translatable="true">Redigera regel</string>
+    <string name="compose_rule_details" translatable="true">Regelinformation</string>
+    <string name="compose_rule_select" translatable="true">Välj %1$s</string>
+    <string name="wg_compose_generate_key" translatable="true">Generera nyckelpar</string>
+    <string name="wg_compose_refresh" translatable="true">Uppdatera</string>
+    <string name="wg_compose_choose_country" translatable="true">Välj land</string>
+    <string name="compose_field_invalid_input" translatable="true">Ogiltiga indata</string>
+    <string name="statistics_expanded" translatable="true">Utvidgad</string>
+    <string name="statistics_collapsed" translatable="true">Hopfälld</string>
+    <string name="local_blocklist_apply_unavailable" translatable="true">Motorn för blocklistor på enheten är inte tillgänglig. Starta VPN eller hämta blocklistor och försök igen.</string>
+    <string name="remote_blocklist_apply_unavailable" translatable="true">Motorn för fjärrblocklistor är inte tillgänglig. Starta VPN och försök igen.</string>
+    <plurals name="wg_automation_notif_summary">
+        <item quantity="one">Kunde inte %1$s %2$d av %3$d WireGuard-konfiguration</item>
+        <item quantity="other">Kunde inte %1$s %2$d av %3$d WireGuard-konfigurationer</item>
+    </plurals>
+    <plurals name="settings_wireguard_heading_on">
+        <item quantity="one">%1$d WireGuard-konfiguration är aktiv</item>
+        <item quantity="other">%1$d WireGuard-konfigurationer är aktiva</item>
+    </plurals>
+    <plurals name="dns_automation_notif_summary">
+        <item quantity="one">Kunde inte uppdatera DNS (%1$d problem)</item>
+        <item quantity="other">Kunde inte uppdatera DNS (%1$d problem)</item>
+    </plurals>
+    <plurals name="automation_status_apps_allowed">
+        <item quantity="one">%1$d app tillåten</item>
+        <item quantity="other">%1$d appar tillåtna</item>
+    </plurals>
+    <plurals name="rpn_remote_service_selected_count">
+        <item quantity="one">%1$d plats vald</item>
+        <item quantity="other">%1$d platser valda</item>
     </plurals>
 </resources>
